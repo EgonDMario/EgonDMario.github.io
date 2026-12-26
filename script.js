@@ -34,14 +34,14 @@
     menuToggle.addEventListener("click", function () {
       var open = mobileDrawer.classList.toggle("is-open");
       menuToggle.setAttribute("aria-expanded", String(open));
-      menuToggle.setAttribute("aria-label", open ? "关闭导航菜单" : "打开导航菜单");
+      menuToggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
     });
 
     mobileDrawer.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
         mobileDrawer.classList.remove("is-open");
         menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "打开导航菜单");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
       });
     });
   }
@@ -155,7 +155,7 @@
       if (!label) return;
       var textNode = label.firstChild;
       if (textNode && textNode.nodeType === Node.TEXT_NODE) {
-        textNode.nodeValue = expanded ? "收起详情 " : "展开详情 ";
+        textNode.nodeValue = expanded ? "Hide details " : "View details ";
       }
     }
     syncLabel(btn.getAttribute("aria-expanded") === "true");
@@ -193,11 +193,11 @@
     copyBtn.addEventListener("click", function () {
       var text = "EgonDMario";
       function markCopied() {
-        copyBtn.textContent = "已复制";
+        copyBtn.textContent = "Copied";
         copyBtn.classList.add("is-copied");
         clearTimeout(resetTimer);
         resetTimer = setTimeout(function () {
-          copyBtn.textContent = "复制 ID";
+          copyBtn.textContent = "Copy handle";
           copyBtn.classList.remove("is-copied");
         }, 2000);
       }

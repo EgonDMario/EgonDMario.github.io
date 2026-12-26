@@ -633,12 +633,36 @@ button {
   color: var(--ink);
 }
 
+.credentials-layout {
+  display: grid;
+  grid-template-columns: 164px minmax(0, 1fr);
+  gap: 32px;
+  padding-top: 28px;
+  border-top: 1px solid var(--rule);
+  align-items: start;
+}
+
+.credly-badge-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  background: #ffffff;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  box-shadow: var(--shadow-soft);
+  width: fit-content;
+}
+
+.credly-badge-wrap iframe {
+  display: block;
+  border: 0;
+}
+
 .honors-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px 36px;
-  padding-top: 28px;
-  border-top: 1px solid var(--rule);
+  gap: 24px 32px;
 }
 
 .honors-col h3 {
@@ -1402,6 +1426,15 @@ button {
 
   .avatar-frame {
     max-width: 220px;
+  }
+
+  .credentials-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .credly-badge-wrap {
+    max-width: 196px;
   }
 
   .honors-grid,

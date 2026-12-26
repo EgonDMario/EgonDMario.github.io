@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EgonDMario · 超级马里奥 — Java 后端、企业架构与生活手札</title>
+  <title>EgonDMario — Java Backend, Enterprise Architecture &amp; Field Notes</title>
   <meta
     name="description"
-    content="EgonDMario（超级马里奥）个人主页：3 年 Java 后端与企业架构研发经验，关注 DDD/COLA、高并发基础设施、云原生底座与 AI 智能体；下班后热爱二次元、电子游戏、运动健身与读书。"
+    content="Personal homepage of EgonDMario: Java backend and enterprise architecture engineer in Hangzhou focusing on DDD/COLA, high-concurrency infrastructure, cloud-native platforms, and AI agents — plus anime, video games, fitness, and books."
   />
-  <meta property="og:title" content="EgonDMario · 超级马里奥 — 个人主页" />
+  <meta property="og:title" content="EgonDMario — Personal Homepage" />
   <meta
     property="og:description"
-    content="写稳每一行核心链路，搭好每一层云原生底座；屏幕之外在番剧、游戏、力量训练与书页之间保持好奇心。"
+    content="Building resilient core systems and cloud-native foundations — recharging with anime, video games, fitness, and books."
   />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="./assets/hero-studio.jpg" />
@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="./styles.css" />
@@ -41,17 +41,21 @@
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" id="brand-home">
-        <span class="seal-mark" aria-hidden="true">星</span>
+        <span class="seal-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.5 L14.4 9.6 L21.5 12 L14.4 14.4 L12 21.5 L9.6 14.4 L2.5 12 L9.6 9.6 Z"></path>
+          </svg>
+        </span>
         <span>EgonDMario</span>
       </a>
 
-      <nav class="nav-links" aria-label="主导航">
-        <a href="#about">关于</a>
-        <a href="#projects">项目</a>
-        <a href="#experience">履历</a>
-        <a href="#stack">技术栈</a>
-        <a href="#life">生活</a>
-        <a href="#contact">联系</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#stack">Stack</a>
+        <a href="#life">Beyond Code</a>
+        <a href="#contact">Contact</a>
       </nav>
 
       <div class="header-actions">
@@ -59,8 +63,8 @@
           type="button"
           class="icon-btn theme-btn"
           id="theme-toggle"
-          aria-label="切换明暗主题"
-          title="切换明暗主题"
+          aria-label="Toggle color theme"
+          title="Toggle color theme"
         >
           <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
@@ -75,7 +79,7 @@
           type="button"
           class="icon-btn menu-btn"
           id="menu-toggle"
-          aria-label="打开导航菜单"
+          aria-label="Open navigation menu"
           aria-expanded="false"
           aria-controls="mobile-drawer"
         >
@@ -86,13 +90,13 @@
       </div>
     </div>
 
-    <nav class="mobile-drawer" id="mobile-drawer" aria-label="移动端导航">
-      <a href="#about">关于</a>
-      <a href="#projects">代表项目</a>
-      <a href="#experience">工程履历</a>
-      <a href="#stack">技术版图</a>
-      <a href="#life">代码之外</a>
-      <a href="#contact">联系与传送门</a>
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Featured Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#stack">Tech Stack</a>
+      <a href="#life">Beyond Code</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
@@ -103,19 +107,19 @@
         <div class="hero-copy">
           <p class="hero-eyebrow">Hangzhou · Java Backend &amp; Architecture</p>
           <h1 class="hero-title">
-            超级马里奥
-            <span class="hero-subname">EgonDMario</span>
+            EgonDMario
+            <span class="hero-subname">Enterprise Architecture · Cloud Native · AI Agents</span>
           </h1>
           <p class="hero-lead">
-            写稳每一行核心链路，搭好每一层云原生底座。专注复杂企业业务建模、高并发基础设施组件、数据库深度调优与 AI 智能体工程化落地。
+            I build resilient core systems and cloud-native foundations — focused on complex domain modeling, high-concurrency infrastructure components, database performance tuning, and production AI agent engineering.
           </p>
           <p class="hero-life-line">
-            屏幕之内建造「星垣」，屏幕之外在二次元、电子游戏、运动健身与书页之间保持好奇心。
+            On screen I build Stellar Enclosure; off screen I recharge with anime, video games, strength training, and books.
           </p>
 
           <div class="hero-actions">
             <a href="#projects" class="btn-primary" id="hero-projects-cta">
-              查看代表项目
+              Explore projects
               <span aria-hidden="true">→</span>
             </a>
             <a
@@ -125,15 +129,15 @@
               class="btn-text"
               id="hero-github-link"
             >
-              GitHub 主页
+              GitHub Profile
               <span aria-hidden="true">↗</span>
             </a>
           </div>
 
-          <div class="hero-credentials" aria-label="关键资质">
-            <span>杭州 E 类人才</span>
-            <span>TOGAF-EA-Practitioner</span>
-            <span>软考高级 · 系统分析师</span>
+          <div class="hero-credentials" aria-label="Key credentials">
+            <span>Hangzhou Class-E Talent</span>
+            <span>TOGAF® EA Practitioner</span>
+            <span>Senior System Analyst</span>
           </div>
         </div>
 
@@ -141,13 +145,13 @@
           <div class="hero-frame">
             <img
               src="./assets/hero-studio.jpg"
-              alt="晨光里的书房插画：落地窗外是杭州式的湖山与远云，室内有书架、架构草图、游戏手柄、跑鞋和壶铃"
+              alt="Editorial illustration of a sunlit study room overlooking misty lake hills, with bookshelves, architectural sketches, a game controller, kettlebell, and running shoes"
               width="1152"
               height="864"
             />
           </div>
           <figcaption class="figure-caption">
-            <span>代码、书稿、手柄与跑鞋，都在这张书桌旁。</span>
+            <span>Code, books, a controller, and running shoes by the same desk.</span>
             <code>30.25°N · 120.16°E</code>
           </figcaption>
         </figure>
@@ -155,23 +159,23 @@
     </section>
 
     <!-- Ruled Metrics Strip -->
-    <section class="metrics-strip" aria-label="工程关键指标">
+    <section class="metrics-strip" aria-label="Selected engineering metrics">
       <div class="container metrics-grid">
         <div class="metric-item reveal">
-          <div class="metric-value">3 年+</div>
-          <div class="metric-label">Java 后端与企业架构实战（2023.08 起）</div>
+          <div class="metric-value">3+&nbsp;yrs</div>
+          <div class="metric-label">Java backend &amp; architecture engineering (since Aug 2023)</div>
         </div>
         <div class="metric-item reveal">
-          <div class="metric-value">16 万+</div>
-          <div class="metric-label">生产用户支撑 · 集团费控日均 ~3,000 单</div>
+          <div class="metric-value">160K+</div>
+          <div class="metric-label">Production users · ~3,000 daily expense claims</div>
         </div>
         <div class="metric-item reveal">
           <div class="metric-value">30&nbsp;min → 1.5&nbsp;s</div>
-          <div class="metric-label">8 GB 内存下业绩明细两轮深度调优</div>
+          <div class="metric-label">Performance-detail query tuning under 8 GB RAM</div>
         </div>
         <div class="metric-item reveal">
           <div class="metric-value">46.02 → 0.78&nbsp;ms</div>
-          <div class="metric-label">pgvector HNSW 索引排查与候选 SQL 加速</div>
+          <div class="metric-label">pgvector HNSW index fix for candidate SQL</div>
         </div>
       </div>
     </section>
@@ -182,9 +186,9 @@
         <header class="section-header reveal">
           <div>
             <div class="section-kicker">01 · Profile</div>
-            <h2 class="section-title">关于我</h2>
+            <h2 class="section-title">About</h2>
           </div>
-          <p class="section-note">从机械制图与机器人控制出发，一步步走进分布式系统、云原生底座与智能体工程。</p>
+          <p class="section-note">From mechanical design and robotics to distributed systems, cloud-native platforms, and AI agents.</p>
         </header>
 
         <div class="about-grid">
@@ -192,7 +196,7 @@
             <div class="avatar-frame">
               <img
                 src="./assets/avatar.jpg"
-                alt="EgonDMario 编辑风插画肖像：戴着眼镜站在暮色湖山阳台边，怀抱精装书仰望星图"
+                alt="Editorial portrait illustration of an engineer wearing glasses on a balcony overlooking misty hills and faint star constellations, holding a hardcover book"
                 width="720"
                 height="720"
                 loading="lazy"
@@ -200,58 +204,72 @@
             </div>
             <ul class="profile-meta">
               <li>
-                <span class="meta-key">坐标</span>
-                <span class="meta-val">浙江 · 杭州</span>
+                <span class="meta-key">Location</span>
+                <span class="meta-val">Hangzhou, China</span>
               </li>
               <li>
-                <span class="meta-key">角色</span>
-                <span class="meta-val">Java 后端 / 架构研发</span>
+                <span class="meta-key">Focus</span>
+                <span class="meta-val">Java Backend &amp; Architecture</span>
               </li>
               <li>
-                <span class="meta-key">本科</span>
-                <span class="meta-val">机械设计制造及自动化</span>
+                <span class="meta-key">Degree</span>
+                <span class="meta-val">B.Eng. Mechanical Design</span>
               </li>
               <li>
-                <span class="meta-key">软著</span>
-                <span class="meta-val">3 项软件著作权</span>
+                <span class="meta-key">IP</span>
+                <span class="meta-val">3 Software Copyrights</span>
               </li>
             </ul>
           </aside>
 
           <div class="about-prose reveal">
             <p>
-              你好，我是<strong>超级马里奥（EgonDMario）</strong>，常驻杭州。本科读的是<strong>机械设计制造及其自动化</strong>（2020–2024，综测专业前五），在机器人竞赛、工程成图、数学建模和蓝桥杯之间折腾了四年，也顺手拿下了几项软件著作权。机械工程训练给了我一个受用至今的习惯：<strong>先看清受力路径与边界约束，再动笔搭结构。</strong>
+              Hi, I'm <strong>EgonDMario</strong>, a backend and enterprise architecture engineer based in Hangzhou. I earned a <strong>B.Eng. in Mechanical Design, Manufacturing &amp; Automation</strong> (2020–2024, ranked top 5 in my cohort), spending four years across robotics competitions, technical modeling, math contests, and algorithm programming. Mechanical engineering left me with a lasting habit: <strong>trace the load paths and boundary constraints before you draw the structure.</strong>
             </p>
             <p>
-              走入后端研发后，我先后深耕企业级安全中台、工业云平台、大型汽车集团费控、千万级进项票务合规、HR/OA 工作流以及零售 SaaS 业财税一体化系统。平时最着迷的不是堆叠名词，而是把<strong>复杂多变的业务规则收拢到清晰的骨架里</strong>——用策略、工厂、模板方法、责任链与状态模式消除腐化，用执行计划、锁粒度与内存分配把慢查询从分钟级压回秒级。
+              Since moving into software engineering, I have built enterprise security platforms, industrial cloud services, group-scale expense control systems, high-throughput invoice compliance engines, HR/OA workflows, and retail SaaS finance-and-tax platforms. What excites me most is not chasing buzzwords, but <strong>pulling messy business rules into clean, durable skeletons</strong> — isolating change through proven design patterns and solving slow queries at the level of execution plans, lock granularity, and memory allocation.
             </p>
             <p>
-              工作之外，我更像是一个典型的长期主义玩家：喜欢在开源项目「星垣（Stellar Enclosure）」里从一台裸机虚拟化一路搭到多租户平台与 GitOps；也喜欢合上电脑去追一部好番、通关一款关卡精巧的游戏、完成一次专注的力量训练，或者安静翻完几章书。
+              Outside day-to-day delivery, I approach engineering as a long-horizon craft: building <strong>Stellar Enclosure</strong> end-to-end from bare-metal virtualization to Kubernetes, lakehouse analytics, and GitOps — and stepping away from the screen for a great anime arc, a tightly designed video game, a focused strength session, or a quiet chapter of a book.
             </p>
 
             <blockquote class="about-quote">
-              稳定的骨架靠抽象沉淀，易变的规则靠模式隔离；<br />
-              好的架构像好游戏、好书和好建筑一样——边界清晰、规则自洽、反馈利落。
+              Keep the core skeleton stable through clean abstractions, and isolate volatile rules behind clear patterns.<br />
+              Good architecture feels like a good game, book, or building — clear boundaries, coherent rules, and crisp feedback.
             </blockquote>
 
-            <div class="honors-grid">
-              <div class="honors-col">
-                <h3>资质与认证</h3>
-                <ul class="honors-list">
-                  <li>杭州 E 类人才</li>
-                  <li>TOGAF-EA-Practitioner 企业架构认证</li>
-                  <li>软考高级 · 系统分析师 / 中级 · 软件设计师</li>
-                  <li>阿里云 ACA 云计算认证</li>
-                </ul>
+            <div class="credentials-layout">
+              <div class="credly-badge-wrap" aria-label="Verified TOGAF certification badge">
+                <div
+                  data-iframe-width="150"
+                  data-iframe-height="270"
+                  data-share-badge-id="7fb8ff7c-d32a-4450-9c77-06e4caeefc7b"
+                  data-share-badge-host="https://www.credly.com"
+                ></div>
+                <script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
               </div>
-              <div class="honors-col">
-                <h3>软著与竞赛荣誉</h3>
-                <ul class="honors-list">
-                  <li>软著：《基于 DDD 的学术交流论坛平台》《beeAuth》《Good Stocks》</li>
-                  <li>蓝桥杯全国总决赛二等奖（河南省一等奖）</li>
-                  <li>高教杯成图大赛国赛团体二等 / 个人全能三等 / 3D 打印二等</li>
-                  <li>河南省机器人竞赛一等奖 · 亚太地区数学建模三等奖</li>
-                </ul>
+
+              <div class="honors-grid">
+                <div class="honors-col">
+                  <h3>Certifications</h3>
+                  <ul class="honors-list">
+                    <li>The Open Group Certified: TOGAF® EA Practitioner</li>
+                    <li>Hangzhou Class-E Talent</li>
+                    <li>Senior System Analyst (Ruankao Senior)</li>
+                    <li>Software Designer (Ruankao Intermediate)</li>
+                    <li>Alibaba Cloud ACA Cloud Computing</li>
+                  </ul>
+                </div>
+                <div class="honors-col">
+                  <h3>Copyrights &amp; Awards</h3>
+                  <ul class="honors-list">
+                    <li>Copyrights: DDD Academic Forum, beeAuth, Good Stocks</li>
+                    <li>Lanqiao Cup National 2nd Prize (Provincial 1st)</li>
+                    <li>National Advanced Graphics &amp; Modeling (Team 2nd, Individual 3rd, 3D Printing 2nd)</li>
+                    <li>Henan Robotics Competition 1st Prize</li>
+                    <li>APAC Mathematical Contest in Modeling 3rd Prize</li>
+                  </ul>
+                </div>
               </div>
             </div>
           </div>
@@ -265,9 +283,9 @@
         <header class="section-header reveal">
           <div>
             <div class="section-kicker">02 · Selected Works</div>
-            <h2 class="section-title">代表开源与架构实践</h2>
+            <h2 class="section-title">Featured Projects</h2>
           </div>
-          <p class="section-note">从企业级全栈数字平台到跨平台本地优先文献阅读器，都坚持端到端做透。</p>
+          <p class="section-note">From a multi-tenant enterprise digital platform to a local-first research reader, built end-to-end.</p>
         </header>
 
         <!-- Project 01: Stellar Enclosure -->
@@ -276,8 +294,8 @@
           <div>
             <div class="project-top">
               <div>
-                <h3 class="project-title">Stellar Enclosure（星垣）</h3>
-                <p class="project-subtitle">按 TOGAF ADM 规划的四域多租户企业级数字平台 · 端到端全栈落地</p>
+                <h3 class="project-title">Stellar Enclosure</h3>
+                <p class="project-subtitle">TOGAF 4A Multi-Tenant Enterprise Digital Platform · End-to-End Full-Stack</p>
               </div>
               <a
                 href="https://github.com/Stellar-Enclosure"
@@ -290,11 +308,11 @@
               </a>
             </div>
             <p class="project-desc">
-              围绕「紫微（共享技术）、太微（组织治理）、天市（经营交易）、四象（工业产业）」四域展开，由个人从底层私有云基础设施一路搭建到后端公共组件、流程与 AI 智能体、湖仓数仓、微前端门户及 GitOps/SRE 全链路交付；已上线 1 个门户宿主、1 个独立官网与 10 个注册业务应用。
+              Designed under TOGAF ADM across four enterprise domains — <em>Ziwei</em> (Shared Tech), <em>Taiwei</em> (Governance), <em>Tianshi</em> (Commerce &amp; Operations), and <em>Sixiang</em> (Industry). Built solo from private-cloud virtualization and Kubernetes through shared backend components, workflows, AI agents, lakehouse analytics, micro-frontends, and GitOps — running 1 portal host, 1 public website, and 10 registered business apps.
             </p>
 
             <div class="domain-switcher" id="stellar-switcher">
-              <div class="domain-tabs" role="tablist" aria-label="星垣平台架构分域">
+              <div class="domain-tabs" role="tablist" aria-label="Stellar Enclosure architecture domains">
                 <button
                   type="button"
                   class="domain-tab"
@@ -304,7 +322,7 @@
                   aria-controls="panel-ziwei"
                 >
                   <span class="tab-code">01 · CORE</span>
-                  <span class="tab-name">紫微 · 底座与组件</span>
+                  <span class="tab-name">Ziwei · Foundation</span>
                 </button>
                 <button
                   type="button"
@@ -315,7 +333,7 @@
                   aria-controls="panel-taiwei"
                 >
                   <span class="tab-code">02 · FLOW &amp; AI</span>
-                  <span class="tab-name">流程与智能体</span>
+                  <span class="tab-name">Workflow &amp; Agents</span>
                 </button>
                 <button
                   type="button"
@@ -326,7 +344,7 @@
                   aria-controls="panel-tianshi"
                 >
                   <span class="tab-code">03 · DATA &amp; WEB</span>
-                  <span class="tab-name">经营、湖仓与微前端</span>
+                  <span class="tab-name">Lakehouse &amp; Portal</span>
                 </button>
                 <button
                   type="button"
@@ -337,19 +355,19 @@
                   aria-controls="panel-infra"
                 >
                   <span class="tab-code">04 · CLOUD &amp; SRE</span>
-                  <span class="tab-name">私有云与 GitOps</span>
+                  <span class="tab-name">Private Cloud &amp; GitOps</span>
                 </button>
               </div>
 
               <div class="domain-panel" role="tabpanel" id="panel-ziwei" aria-labelledby="tab-ziwei">
                 <div class="domain-panel-head">
-                  <h4>COLA/CQERS 底座、ASM 字节码治理与自研组件矩阵</h4>
-                  <span class="domain-metric">22 个运行时组件</span>
+                  <h4>COLA/CQERS Core, ASM Bytecode Governance &amp; Shared Components</h4>
+                  <span class="domain-metric">22 runtime components</span>
                 </div>
                 <ul class="domain-points">
-                  <li>以 Parent POM + BOM 统一治理 5 类 Archetype 脚手架与离线生成器；自研基于 ASM 的构建期架构校验插件与 premain Java Agent。</li>
-                  <li>落地 MP-SDJ（租户分片/读写分离/SQL SHA-256 校验）、Transactional Outbox（SKIP LOCKED 并发领取）、Guava+Redis 两级缓存、动态线程池及 Access Guard 零 RTT O(1) 名单镜像。</li>
-                  <li>「天权」OAuth2/OIDC/JWKS + RBAC3 单点登录与组织数据权限过滤；「天枢」统一元数据/国际化/AI 资产版本；「玉衡」聚合 HTTP/RPC 与 MCP 代理。</li>
+                  <li>Managed 5 Maven archetypes and an offline code generator through a unified Parent POM + BOM; wrote an ASM build-time architecture verifier and premain Java Agent.</li>
+                  <li>Built MP-SDJ (tenant sharding, read/write split, SQL SHA-256 checks), Transactional Outbox (<code>SKIP LOCKED</code> dispatch), Guava + Redis two-level caching, dynamic thread pools, and Access Guard with zero-RTT O(1) in-memory ACL mirrors.</li>
+                  <li>Delivered <em>Tianquan</em> (OAuth2/OIDC/JWKS + RBAC3 SSO &amp; data permissions), <em>Tianshu</em> (metadata, i18n, and AI asset versioning), and <em>Yuheng</em> (HTTP/RPC gateway with MCP proxying).</li>
                 </ul>
                 <div class="tag-row">
                   <span class="tech-tag">Java 25</span>
@@ -363,13 +381,13 @@
 
               <div class="domain-panel" role="tabpanel" id="panel-taiwei" aria-labelledby="tab-taiwei" hidden>
                 <div class="domain-panel-head">
-                  <h4>工作流编排、智能体断线续传与混合 RAG 检索引擎</h4>
+                  <h4>Workflow Orchestration, Resumable AI Agents &amp; Hybrid RAG</h4>
                   <span class="domain-metric">pgvector 46.02 → 0.78 ms</span>
                 </div>
                 <ul class="domain-points">
-                  <li>「天机」基于 Flowable 8 编排人工审批、DMN 决策与智能体；整合 Spring AI + Google ADK，以虚拟线程 + Redis Streams 解耦流式 SSE，支持断线续传。</li>
-                  <li>在 Kata Containers 沙箱中借快照与检查点实现多轮编辑修复；「天璇」关联全链路事件与 Trace ID（实测 4 会话 111 条事件 ID 全匹配）。</li>
-                  <li>「瑶光」知识库支持多级 ACL 下 RRF 混合检索与精排；通过 EXPLAIN ANALYZE 修复 HNSW 未命中，4,000 条 1,536 维向量候选 SQL 从 46.02 ms 降至 0.78 ms。</li>
+                  <li><em>Tianji</em> orchestrates human approvals, DMN decisions, and AI agents on Flowable 8 — pairing Spring AI and Google ADK with virtual threads and Redis Streams for resumable SSE generation.</li>
+                  <li>Runs multi-turn agent edit-and-repair loops inside Kata Containers sandboxes with snapshots; <em>Tianxuan</em> correlates end-to-end events and Trace IDs (4 sessions, 111/111 matched event IDs).</li>
+                  <li><em>Yaoguang</em> supports ACL-aware RRF hybrid retrieval and reranking; diagnosed a pgvector HNSW index miss via <code>EXPLAIN ANALYZE</code>, cutting 4,000 × 1,536-dim candidate SQL from 46.02 ms to 0.78 ms.</li>
                 </ul>
                 <div class="tag-row">
                   <span class="tech-tag">Flowable 8</span>
@@ -383,13 +401,13 @@
 
               <div class="domain-panel" role="tabpanel" id="panel-tianshi" aria-labelledby="tab-tianshi" hidden>
                 <div class="domain-panel-head">
-                  <h4>C 端履约、湖仓一体数仓与微前端多端矩阵</h4>
-                  <span class="domain-metric">36 个分层模型 · 11 端联动</span>
+                  <h4>Commerce Fulfillment, Lakehouse Analytics &amp; Micro-Frontend Suite</h4>
+                  <span class="domain-metric">36 dbt models · 11 synced apps</span>
                 </div>
                 <ul class="domain-points">
-                  <li>「宗人」无密码邮箱 OTP/PKCE 与多设备会话、「传舍」模板/SSE 站内信、「列肆/帛度」幂等发放会员与双桶配额账本。</li>
-                  <li>基于 Apache Doris 4.1.5 + Iceberg v2 + Lakekeeper + Ceph RGW + dbt 构建 36 个分层模型（ODS→ADS），打通审计入湖与多租户对账。</li>
-                  <li>React 19 + AntD 6 + Wujie 2 打造门户与 10 个业务前端，另以 Next.js 导出官网；发布 web-shared 与 RBAC3 React SDK 两个 npm 包，并落地 @xyflow/react 可视化编排画布。</li>
+                  <li>Delivered <em>Zongren</em> (passwordless email OTP/PKCE &amp; multi-device sessions), <em>Chuanshe</em> (templates &amp; SSE notifications), and <em>Liesi / Bodu</em> (idempotent memberships &amp; dual-bucket quota ledgers).</li>
+                  <li>Built 36 layered models (ODS → ADS) on Apache Doris 4.1.5 + Iceberg v2 + Lakekeeper + Ceph RGW + dbt with automated compaction and multi-tenant reconciliation tests.</li>
+                  <li>Crafted a Portal host and 10 business apps with React 19, AntD 6, and Wujie 2 plus a static Next.js site; published <code>web-shared</code> and RBAC3 React SDK npm packages alongside an <code>@xyflow/react</code> workflow canvas.</li>
                 </ul>
                 <div class="tag-row">
                   <span class="tech-tag">Doris 4.1.5</span>
@@ -403,13 +421,13 @@
 
               <div class="domain-panel" role="tabpanel" id="panel-infra" aria-labelledby="tab-infra" hidden>
                 <div class="domain-panel-head">
-                  <h4>私有云底座、高可用云原生集群与 GitOps/SRE 交付</h4>
-                  <span class="domain-metric">15 台 VM · 10/10 Argo CD</span>
+                  <h4>Private Cloud, High-Availability Kubernetes &amp; GitOps / SRE</h4>
+                  <span class="domain-metric">15 VMs · 10/10 Argo CD apps</span>
                 </div>
                 <ul class="domain-points">
-                  <li>基于 Proxmox VE 9.2 + Ansible 自动化交付 15 台 Rocky Linux 10 VM，构建 10 节点高可用 K8s 1.35，落地 Cilium（Gateway API/GAMMA）、MetalLB 与 Ceph 20。</li>
-                  <li>以 Operator 部署 CNPG PostgreSQL 18(pgvector)、Redis Cluster 与 RabbitMQ 并完成 PITR 隔离恢复验收。</li>
-                  <li>搭建 Grafana LGTM + Alloy 告警与 5 层自愈、PSA restricted、CEL 准入护栏与 Velero 每日加密灾备；GitLab CI → Harbor → Argo CD（10 个 Application 100% 纳管）与 Playwright E2E。</li>
+                  <li>Provisioned 15 Rocky Linux 10 VMs via Proxmox VE 9.2 + Ansible to operate a 10-node HA Kubernetes 1.35 cluster with Cilium (Gateway API / GAMMA), MetalLB, and Ceph 20 storage.</li>
+                  <li>Deployed CNPG PostgreSQL 18 (pgvector), Redis Cluster, and RabbitMQ via Operators with isolated PITR recovery verification.</li>
+                  <li>Built Grafana LGTM + Alloy observability with 5-layer self-healing alerts, PSA restricted enforcement, native CEL admission guardrails, Velero encrypted backups, GitLab CI → Harbor → Argo CD (10/10 apps), and Playwright E2E.</li>
                 </ul>
                 <div class="tag-row">
                   <span class="tech-tag">Proxmox VE</span>
@@ -431,29 +449,29 @@
             <div class="project-top">
               <div>
                 <h3 class="project-title">SmartReader</h3>
-                <p class="project-subtitle">本地优先智能科研文献管理与阅读平台 · 跨平台桌面端</p>
+                <p class="project-subtitle">Local-First Intelligent Research Reader &amp; Library · Cross-Platform Desktop</p>
               </div>
             </div>
             <p class="project-desc">
-              围绕「读书与研究」场景自研的桌面工具：结合 React 18 / TypeScript 前端与 Tauri 2 / Rust 原生层，将 PDF 管理、双窗格对比阅读、书稿编排与双模 RAG 向量溯源收进一个轻量离线优先的工作台。
+              A desktop workbench crafted for deep reading and research — combining a React 18 / TypeScript interface with a Tauri 2 / Rust native core to unify PDF management, side-by-side reading, book authoring, and citation-backed dual-mode RAG in an offline-first app.
             </p>
 
             <div class="reader-grid">
               <div class="reader-item">
-                <h4>双窗格阅读与渲染调度</h4>
-                <p>基于 PDF.js 实现两篇文献独立并排对比、目录偏移批量校正；针对长文档设计预渲染、优先级调度、并发限流与缓存淘汰复用，并可内嵌中文字体导出可检索批注 PDF。</p>
+                <h4>Dual-Pane Reader &amp; Render Scheduling</h4>
+                <p>Built side-by-side independent PDF reading on PDF.js with batch TOC page-offset correction, pre-rendering, priority scheduling, concurrency limits, cache reuse, and offline annotated PDF export with embedded CJK fonts.</p>
               </div>
               <div class="reader-item">
-                <h4>多模型适配与双模 RAG 溯源</h4>
-                <p>通过策略 + 适配器模式接入多厂商 OpenAI 兼容模型；本地模式在 Rust 端基于 SQLite 计算余弦相似度，远程对接 Milvus 并按文献/模型指纹增量重建索引，支持页码回跳。</p>
+                <h4>Multi-Model Adapters &amp; Dual-Mode RAG</h4>
+                <p>Uses Strategy + Adapter patterns for OpenAI-compatible providers. Local mode computes cosine similarity directly inside Rust/SQLite; remote mode syncs with Milvus for incremental, fingerprint-based indexing with page jump-back citations.</p>
               </div>
               <div class="reader-item">
-                <h4>本地书稿引擎与多格式导出</h4>
-                <p>兼容 GitBook、mdBook 与 Markdown 语法双向解析，支持章节拖拽、四态分屏编辑与外部改动冲突拦截，离线导出带书签 PDF 或单文件搜索 HTML。</p>
+                <h4>Local Book Workbench &amp; Offline Export</h4>
+                <p>Supports bidirectional GitBook, mdBook, and Markdown parsing with drag-and-drop chapters, four-mode split editing, external edit conflict detection, and offline export to bookmarked PDF or single-file searchable HTML.</p>
               </div>
               <div class="reader-item">
-                <h4>内容去重与端到端加密</h4>
-                <p>采用 SHA-256 内容哈希跨文件名去重，PBKDF2 + AES-256-GCM 加密受控文件、索引与批注（密钥仅驻留会话内存），单 SQLite 事务 + 乐观版本号防止并发旧写覆盖。</p>
+                <h4>Deduplication &amp; End-to-End Encryption</h4>
+                <p>Uses SHA-256 content hashes for cross-filename deduplication, PBKDF2 + AES-256-GCM to protect managed files, indexes, and annotations (keys live only in session memory), and single SQLite transactions with optimistic versioning.</p>
               </div>
             </div>
             <div class="tag-row" style="margin-top: 16px;">
@@ -476,9 +494,9 @@
         <header class="section-header reveal">
           <div>
             <div class="section-kicker">03 · Experience</div>
-            <h2 class="section-title">工程履历与实战亮点</h2>
+            <h2 class="section-title">Engineering Experience</h2>
           </div>
-          <p class="section-note">出于公开脱敏考虑，按业务领域与系统规模呈现；点击条目可展开核心技术方案。</p>
+          <p class="section-note">Summarized by domain and scale for public privacy; click any entry to inspect the technical approach.</p>
         </header>
 
         <div class="exp-list reveal">
@@ -490,13 +508,13 @@
               aria-controls="exp-panel-1"
               id="exp-btn-1"
             >
-              <span class="exp-period">2026.03 — 至今</span>
+              <span class="exp-period">Mar 2026 — Present</span>
               <div>
-                <h3 class="exp-role">零售 SaaS 业财税一体化 &amp; HR/OA 协同平台</h3>
-                <p class="exp-summary">Java 开发工程师 · 财务与税务模块负责人（协同 5 人研发团队）</p>
+                <h3 class="exp-role">Retail SaaS Finance/Tax &amp; HR/OA Platform</h3>
+                <p class="exp-summary">Java Backend Engineer · Finance &amp; Tax Module Lead (5-engineer team)</p>
               </div>
               <span class="exp-toggle-label">
-                收起/展开
+                Hide details
                 <svg class="exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="m6 9 6 6 6-6"></path>
                 </svg>
@@ -504,13 +522,13 @@
             </button>
             <div class="exp-body" id="exp-panel-1">
               <ul class="exp-bullets">
-                <li><strong>业绩明细查询两轮调优（30 分钟/OOM → 1.5 秒）：</strong>在 8 GB 内存约束下，首轮主键游标分批读取降至 ~2 分钟；二轮 SQL 聚合下推 + 窗口函数按订单与 SKU 去重 + Java 虚拟线程并行查询明细与合计，压至 1.5 秒。</li>
-                <li><strong>成本引擎并发调度与重算裁剪：</strong>通过 Redis Lua 脚本原子批量获取单据关联 SKU 锁，保证同 SKU 串行、无冲突并行；以区间最近一次期末调价为基准跳过更早流水，显著降低写库开销。</li>
-                <li><strong>多源单据核算与审批规则引擎：</strong>运用策略、工厂、模板方法与 ACL 防腐层统一接入订单、支付、WMS 与税务消息；HR/WFM 结合组合模式与监听器实现动态表单联动、实例级 CAS 串行消费与防重。</li>
-                <li><strong>企业级 AI 智能体集成：</strong>参与 LLM 智能体后端研发，接入与治理 MCP 工具，维护多轮会话上下文并处理模型异常。</li>
+                <li><strong>Two-round query tuning (30 min / OOM → 1.5 s):</strong> Under an 8 GB memory budget, moved first to keyset cursor batching (~2 min), then pushed aggregation into SQL with window-function deduplication and Java virtual threads to hit 1.5 s.</li>
+                <li><strong>Concurrent cost engine scheduling:</strong> Acquired multi-SKU locks atomically via Redis Lua scripts to serialize conflicting writes while running independent SKUs in parallel, and pruned historical recalculations using the latest period-end price adjustment.</li>
+                <li><strong>Multi-source accounting &amp; workflow rule engine:</strong> Combined Strategy, Factory, Template Method, and ACL patterns across order, payment, WMS, and tax feeds; built dynamic HR/WFM form trees with instance-level CAS serialization and deduplication.</li>
+                <li><strong>Enterprise AI agent backend:</strong> Integrated and managed MCP tools for multi-turn enterprise LLM workflows with structured fault handling.</li>
               </ul>
               <div class="tag-row">
-                <span class="tech-tag">Java 虚拟线程</span>
+                <span class="tech-tag">Virtual Threads</span>
                 <span class="tech-tag">Spring Boot</span>
                 <span class="tech-tag">Activiti</span>
                 <span class="tech-tag">Redis Lua</span>
@@ -528,13 +546,13 @@
               aria-controls="exp-panel-2"
               id="exp-btn-2"
             >
-              <span class="exp-period">2025.03 — 2025.12</span>
+              <span class="exp-period">Mar 2025 — Dec 2025</span>
               <div>
-                <h3 class="exp-role">大型汽车集团费控与报销平台</h3>
-                <p class="exp-summary">Java 开发工程师 · 16 万+ 用户 · 日均约 3,000 笔报销单</p>
+                <h3 class="exp-role">Automotive Group Expense Control Platform</h3>
+                <p class="exp-summary">Java Backend Engineer · 160K+ users · ~3,000 daily expense claims</p>
               </div>
               <span class="exp-toggle-label">
-                展开详情
+                View details
                 <svg class="exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="m6 9 6 6 6-6"></path>
                 </svg>
@@ -542,9 +560,9 @@
             </button>
             <div class="exp-body" id="exp-panel-2" hidden>
               <ul class="exp-bullets">
-                <li><strong>自动审核与外围适配：</strong>责任链 + 策略模式动态编排预算、限额与合规校验节点；适配器模式解耦 OCR、支付及财务凭证接口。</li>
-                <li><strong>千万级报表查询与导出优化：</strong>结合 PostgreSQL 执行计划实施复合覆盖索引、过滤条件下推与延迟关联，部分万条级报表稳定在 <strong>1 秒内</strong> 返回；EasyExcel 游标分批 + 流式导出规避 OOM。</li>
-                <li><strong>分布式防重与多云交付：</strong>以 Spring AOP 为 XXL-JOB 统一织入 Redis 分布式锁，覆盖百度云、阿里云与腾讯云多云 K8s 环境。</li>
+                <li><strong>Automated audit rules &amp; adapters:</strong> Orchestrated budget, policy limit, and compliance checks using Chain of Responsibility + Strategy patterns, decoupling OCR, payment, and voucher APIs behind Adapters.</li>
+                <li><strong>Multi-million-row reporting &amp; streaming export:</strong> Rebuilt composite covering indexes, predicate pushdown, and deferred joins on PostgreSQL to keep key reports <strong>under 1 s</strong>; switched exports to cursor-batched EasyExcel streaming to eliminate OOMs.</li>
+                <li><strong>Distributed safety &amp; multi-cloud delivery:</strong> Wove Redis distributed locks into XXL-JOB tasks via Spring AOP across Kubernetes clusters spanning multiple public clouds.</li>
               </ul>
               <div class="tag-row">
                 <span class="tech-tag">Spring Cloud</span>
@@ -565,13 +583,13 @@
               aria-controls="exp-panel-3"
               id="exp-btn-3"
             >
-              <span class="exp-period">2024.07 — 2025.03</span>
+              <span class="exp-period">Jul 2024 — Mar 2025</span>
               <div>
-                <h3 class="exp-role">交通集团千万级进项票务与税务合规系统</h3>
-                <p class="exp-summary">Java 开发工程师 · ~500 TPS 高并发查重 · 单张检索 ~50 ms</p>
+                <h3 class="exp-role">Transportation Group Invoice &amp; Tax Compliance System</h3>
+                <p class="exp-summary">Java Backend Engineer · ~500 TPS deduplication · ~50 ms single lookup</p>
               </div>
               <span class="exp-toggle-label">
-                展开详情
+                View details
                 <svg class="exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="m6 9 6 6 6-6"></path>
                 </svg>
@@ -579,8 +597,8 @@
             </button>
             <div class="exp-body" id="exp-panel-3" hidden>
               <ul class="exp-bullets">
-                <li><strong>多来源接入与并发防重：</strong>模板方法 + 工厂 + 策略 + 责任链统一多渠道发票归集；组合 ES 检索预判、Redis 分布式锁与数据库唯一约束，压测写入查重吞吐达 <strong>~500 TPS</strong>。</li>
-                <li><strong>千万级检索与合规分析：</strong>精确匹配下沉 ES <code>filter</code> 上下文并裁剪字段，单张查重稳定在 <strong>~50 ms</strong>；借助数据库 <code>LAG/LEAD</code> 窗口函数下推连号/跳号分析，配合 ShardingSphere 垂直拆分与水平分片。</li>
+                <li><strong>Multi-channel ingestion &amp; concurrency control:</strong> Unified invoice pipelines with Template Method, Factory, Strategy, and Chain patterns; layered Elasticsearch lookups, Redis locks, and DB unique constraints to reach <strong>~500 TPS</strong> deduplicated writes.</li>
+                <li><strong>Tens-of-millions search &amp; compliance checks:</strong> Pushed exact matches into ES <code>filter</code> context with field pruning to hold lookup latency at <strong>~50 ms</strong>; used SQL <code>LAG/LEAD</code> window functions and ShardingSphere partitioning for sequence-gap analysis.</li>
               </ul>
               <div class="tag-row">
                 <span class="tech-tag">ShardingSphere</span>
@@ -600,13 +618,13 @@
               aria-controls="exp-panel-4"
               id="exp-btn-4"
             >
-              <span class="exp-period">2023.08 — 2024.03</span>
+              <span class="exp-period">Aug 2023 — Mar 2024</span>
               <div>
-                <h3 class="exp-role">企业安全中台 &amp; 工业数字化运营云平台</h3>
-                <p class="exp-summary">Java 安全开发 / 后端开发实习生 · 状态机、缓存调优与异构系统集成</p>
+                <h3 class="exp-role">Enterprise Security Platform &amp; Industrial Cloud</h3>
+                <p class="exp-summary">Java Security / Backend Intern · State machines, Redis tuning &amp; OA integration</p>
               </div>
               <span class="exp-toggle-label">
-                展开详情
+                View details
                 <svg class="exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="m6 9 6 6 6-6"></path>
                 </svg>
@@ -614,12 +632,12 @@
             </button>
             <div class="exp-body" id="exp-panel-4" hidden>
               <ul class="exp-bullets">
-                <li><strong>安全中台（漏洞治理与威胁建模）：</strong>以状态模式 + 表驱动规则统一校验漏洞流转条件与角色约束，消除多入口分支散落；Redis <code>MGET</code> / Pipeline 批量读取显著降低 RTT，并补齐核心状态机单元测试。</li>
-                <li><strong>工业云平台（微服务与 UAT 闭环）：</strong>以适配器与门面模式隔离第三方 OA 协议差异；参与多存储集群与 K8s 验收环境搭建，驻场定位并闭环客户现场 UAT 缺陷。</li>
+                <li><strong>Security platform (vulnerability lifecycle &amp; threat modeling):</strong> Built a table-driven state machine consolidating role constraints and transition rules; replaced N+1 lookups with Redis <code>MGET</code> / Pipeline batching backed by thorough unit tests.</li>
+                <li><strong>Industrial cloud platform (microservices &amp; UAT):</strong> Isolated third-party OA protocol differences behind Adapters and Facades; assisted with multi-store Kubernetes testbeds and resolved defects on-site during client UAT.</li>
               </ul>
               <div class="tag-row">
                 <span class="tech-tag">Spring Security</span>
-                <span class="tech-tag">状态模式</span>
+                <span class="tech-tag">State Pattern</span>
                 <span class="tech-tag">Redis Pipeline</span>
                 <span class="tech-tag">Spring Cloud Alibaba</span>
                 <span class="tech-tag">MongoDB</span>
@@ -636,35 +654,35 @@
         <header class="section-header reveal">
           <div>
             <div class="section-kicker">04 · Capabilities</div>
-            <h2 class="section-title">技术版图</h2>
+            <h2 class="section-title">Tech Stack</h2>
           </div>
-          <p class="section-note">按工程维度整理常用工具与实践领域，不做虚浮的进度条百分比。</p>
+          <p class="section-note">Grouped by engineering discipline — tools I ship with regularly, without arbitrary percentage bars.</p>
         </header>
 
-        <div class="filter-bar reveal" role="group" aria-label="技术领域筛选">
-          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true" id="filter-all">全部</button>
-          <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false" id="filter-backend">后端与架构</button>
-          <button type="button" class="filter-btn" data-filter="data" aria-pressed="false" id="filter-data">数据与消息</button>
-          <button type="button" class="filter-btn" data-filter="cloud" aria-pressed="false" id="filter-cloud">云原生与 SRE</button>
-          <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false" id="filter-ai">AI 与智能体</button>
-          <button type="button" class="filter-btn" data-filter="frontend" aria-pressed="false" id="filter-frontend">前端与跨端</button>
+        <div class="filter-bar reveal" role="group" aria-label="Filter technologies by category">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true" id="filter-all">All</button>
+          <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false" id="filter-backend">Backend &amp; Architecture</button>
+          <button type="button" class="filter-btn" data-filter="data" aria-pressed="false" id="filter-data">Data &amp; Messaging</button>
+          <button type="button" class="filter-btn" data-filter="cloud" aria-pressed="false" id="filter-cloud">Cloud Native &amp; SRE</button>
+          <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false" id="filter-ai">AI &amp; Agents</button>
+          <button type="button" class="filter-btn" data-filter="frontend" aria-pressed="false" id="filter-frontend">Frontend &amp; Desktop</button>
         </div>
 
         <div class="stack-ledger reveal">
           <div class="stack-group" data-category="backend">
             <div>
-              <h3 class="stack-group-title">后端与架构</h3>
-              <p class="stack-group-note">语言、框架、模式与字节码治理</p>
+              <h3 class="stack-group-title">Backend &amp; Architecture</h3>
+              <p class="stack-group-note">Languages, frameworks, patterns &amp; bytecode</p>
             </div>
             <div class="stack-items">
               <span class="stack-chip">Java 8–25</span>
-              <span class="stack-chip">虚拟线程 / JMM / AQS</span>
+              <span class="stack-chip">Virtual Threads / JMM / AQS</span>
               <span class="stack-chip">Spring Boot 4</span>
               <span class="stack-chip">Spring Cloud Alibaba</span>
               <span class="stack-chip">MyBatis / Dubbo / gRPC</span>
               <span class="stack-chip">DDD / COLA / CQERS</span>
               <span class="stack-chip">TOGAF 4A</span>
-              <span class="stack-chip">ASM 字节码增强</span>
+              <span class="stack-chip">ASM Bytecode</span>
               <span class="stack-chip">Flowable / Activiti</span>
               <span class="stack-chip">OAuth 2.0 / OIDC / RBAC3</span>
             </div>
@@ -672,8 +690,8 @@
 
           <div class="stack-group" data-category="data">
             <div>
-              <h3 class="stack-group-title">数据与消息</h3>
-              <p class="stack-group-note">存储建模、查询优化与一致性</p>
+              <h3 class="stack-group-title">Data &amp; Messaging</h3>
+              <p class="stack-group-note">Storage modeling, tuning &amp; consistency</p>
             </div>
             <div class="stack-items">
               <span class="stack-chip">PostgreSQL (pgvector)</span>
@@ -691,8 +709,8 @@
 
           <div class="stack-group" data-category="cloud">
             <div>
-              <h3 class="stack-group-title">云原生与 SRE</h3>
-              <p class="stack-group-note">从裸机虚拟化到可观测与灾备</p>
+              <h3 class="stack-group-title">Cloud Native &amp; SRE</h3>
+              <p class="stack-group-note">From bare metal to observability &amp; DR</p>
             </div>
             <div class="stack-items">
               <span class="stack-chip">Proxmox VE</span>
@@ -704,38 +722,38 @@
               <span class="stack-chip">GitLab CI / Harbor / Nexus</span>
               <span class="stack-chip">Argo CD (GitOps)</span>
               <span class="stack-chip">Grafana LGTM / OTel</span>
-              <span class="stack-chip">Velero / CEL 护栏</span>
+              <span class="stack-chip">Velero / CEL Guardrails</span>
             </div>
           </div>
 
           <div class="stack-group" data-category="ai">
             <div>
-              <h3 class="stack-group-title">AI 与智能体</h3>
-              <p class="stack-group-note">工具治理、检索增强与沙箱执行</p>
+              <h3 class="stack-group-title">AI &amp; Agents</h3>
+              <p class="stack-group-note">Tool governance, RAG &amp; sandboxed runs</p>
             </div>
             <div class="stack-items">
               <span class="stack-chip">Spring AI</span>
               <span class="stack-chip">Google ADK</span>
-              <span class="stack-chip">MCP 工具治理</span>
+              <span class="stack-chip">MCP Governance</span>
               <span class="stack-chip">Function Calling</span>
-              <span class="stack-chip">混合 RAG (RRF + 精排)</span>
-              <span class="stack-chip">Kata Containers 沙箱</span>
-              <span class="stack-chip">Redis Streams 续传</span>
-              <span class="stack-chip">Claude Code / Codex 协作</span>
+              <span class="stack-chip">Hybrid RAG (RRF + Rerank)</span>
+              <span class="stack-chip">Kata Containers Sandbox</span>
+              <span class="stack-chip">Redis Streams Resumption</span>
+              <span class="stack-chip">Claude Code / Codex</span>
             </div>
           </div>
 
           <div class="stack-group" data-category="frontend">
             <div>
-              <h3 class="stack-group-title">前端与跨端</h3>
-              <p class="stack-group-note">微前端宿主、桌面工具与 E2E</p>
+              <h3 class="stack-group-title">Frontend &amp; Desktop</h3>
+              <p class="stack-group-note">Micro-frontends, desktop tools &amp; E2E</p>
             </div>
             <div class="stack-items">
               <span class="stack-chip">React 19</span>
               <span class="stack-chip">TypeScript / JS</span>
               <span class="stack-chip">Next.js</span>
               <span class="stack-chip">AntD 6 / Vite 8</span>
-              <span class="stack-chip">Wujie 2 微前端</span>
+              <span class="stack-chip">Wujie 2 Micro-Frontends</span>
               <span class="stack-chip">@xyflow/react</span>
               <span class="stack-chip">Tauri 2</span>
               <span class="stack-chip">Rust</span>
@@ -752,21 +770,20 @@
         <header class="section-header reveal">
           <div>
             <div class="section-kicker">05 · Beyond the Terminal</div>
-            <h2 class="section-title">代码之外</h2>
+            <h2 class="section-title">Beyond Code</h2>
           </div>
-          <p class="section-note">技术决定了能造出什么，生活与热爱决定了为什么愿意一直创造下去。</p>
+          <p class="section-note">Engineering shapes what I can build; curiosity outside the terminal shapes why I keep building.</p>
         </header>
 
         <figure class="chapter-banner reveal">
           <img
             src="./assets/banner-desk.jpg"
-            alt="午后阳光洒在窗边木桌上的编辑风插画：湖光远山、翻开的精装书、星图笔记、热咖啡与白色游戏手柄"
+            alt="Editorial illustration of an oak desk by a sunlit window overlooking lake waters and distant hills, with an open book, constellation notebook, coffee mug, and white game controller"
             width="1344"
             height="756"
-            loading="lazy"
           />
           <figcaption>
-            <span>写完一段优雅的重构，刚好泡一杯咖啡，看看窗外的风与云。</span>
+            <span>After a clean refactor: warm coffee, open air, and quiet hills beyond the glass.</span>
             <span>ACG · Gaming · Fitness · Reading</span>
           </figcaption>
         </figure>
@@ -777,11 +794,11 @@
               <svg class="life-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8L12 14.6 7 18.2l1.9-5.8L4 8.8h6.1z"></path>
               </svg>
-              <h3>二次元 · ACG</h3>
+              <h3>Anime &amp; ACG</h3>
               <span class="life-num">01</span>
             </div>
             <p>
-              喜欢世界观扎实、光影克制、人物弧光完整的动画与漫画。这个网站的纸墨配色与「星垣」命名美学，本身就带着一点我对日系叙事、美术氛围与留白感的偏爱——好作品会让人在现实的间隙重新充电。
+              Drawn to anime and manga with thoughtful world-building, restrained lighting, and honest character arcs. The paper-and-ink tone of this site reflects my fondness for quiet editorial aesthetics and storytelling that lingers long after the credits.
             </p>
           </article>
 
@@ -793,11 +810,11 @@
                 <circle cx="15.5" cy="11" r="0.8" fill="currentColor"></circle>
                 <circle cx="17.8" cy="13" r="0.8" fill="currentColor"></circle>
               </svg>
-              <h3>电子游戏 · Gaming</h3>
+              <h3>Video Games</h3>
               <span class="life-num">02</span>
             </div>
             <p>
-              偏爱关卡设计精巧、系统规则自洽、反馈手感利落的电子游戏。ID 里的「超级马里奥」就是一位老玩家的小致敬：碰到卡关的难题时，拆解机制、调整节奏、多试几次，终究能找到那条丝滑的通关路线。
+              I gravitate toward tight level design, coherent mechanics, and crisp feedback loops. The "Mario" nod in my handle is a quiet tribute to classic curiosity — break down the stage, adjust your rhythm, iterate, and enjoy the run.
             </p>
           </article>
 
@@ -806,11 +823,11 @@
               <svg class="life-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"></path>
               </svg>
-              <h3>运动健身 · Fitness</h3>
+              <h3>Fitness &amp; Training</h3>
               <span class="life-num">03</span>
             </div>
             <p>
-              坚持规律的力量与体能训练。复杂系统的演进像是一场长跑，而不是一次冲刺；把身体状态和作息当成需要长期维护的核心服务，稳定输出、保持精力，才能走得更远。
+              Consistent strength and conditioning training keeps everything else sustainable. Complex engineering is a marathon, not a sprint — health and sleep are core services worth maintaining with steady discipline.
             </p>
           </article>
 
@@ -820,17 +837,17 @@
                 <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
                 <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
               </svg>
-              <h3>读书 · Reading</h3>
+              <h3>Reading</h3>
               <span class="life-num">04</span>
             </div>
             <p>
-              屏幕之外习惯安静翻阅技术经典、系统架构方法论以及人文社科与文学作品。碎片信息来得很快，而完整的阅读能帮助人搭起自己的坐标系，在快速变化的时代里留住判断力。
+              Off-screen, I make time for software classics, architecture literature, humanities, and fiction. Fast feeds move quickly; long-form reading helps build an internal compass that holds steady through changing cycles.
             </p>
           </article>
         </div>
 
         <p class="life-subnote reveal">
-          无论是聊分布式架构、开源工具，还是互相安利好番、好游戏、训练动作与书单，都很欢迎来 GitHub 打个招呼。
+          Always glad to trade notes on distributed systems, open-source tools, great anime, memorable games, training routines, or a book worth picking up.
         </p>
       </div>
     </section>
@@ -842,29 +859,32 @@
       <div class="footer-grid">
         <div>
           <div class="section-kicker">06 · Contact</div>
-          <h2 class="footer-title">期待和认真做事的人交流</h2>
+          <h2 class="footer-title">Always happy to connect with thoughtful builders</h2>
           <p class="footer-lead">
-            如果你想交流后端架构、云原生底座、AI 智能体工程，或者单纯想推荐一部值得一看的番剧 / 游戏 / 书，随时可以通过 GitHub 找到我。
+            Whether you want to discuss backend architecture, cloud-native platforms, AI agents, or simply recommend a favorite series, game, or book, feel free to reach out via GitHub.
           </p>
           <div class="handle-bar">
             <span id="handle-text">@EgonDMario</span>
-            <button type="button" class="copy-btn" id="copy-handle-btn">复制 ID</button>
+            <button type="button" class="copy-btn" id="copy-handle-btn">Copy handle</button>
           </div>
         </div>
 
         <div class="footer-links">
           <a href="https://github.com/EgonDMario" target="_blank" rel="noopener noreferrer">
-            GitHub 主页 · EgonDMario ↗
+            GitHub Profile · EgonDMario ↗
           </a>
           <a href="https://github.com/Stellar-Enclosure" target="_blank" rel="noopener noreferrer">
-            开源组织 · Stellar Enclosure ↗
+            Organization · Stellar Enclosure ↗
           </a>
-          <a href="#top">回到顶部 ↑</a>
+          <a href="https://www.credly.com/badges/7fb8ff7c-d32a-4450-9c77-06e4caeefc7b/public_url" target="_blank" rel="noopener noreferrer">
+            TOGAF® Badge · Credly ↗
+          </a>
+          <a href="#top">Back to top ↑</a>
         </div>
       </div>
 
       <div class="colophon">
-        <span>© <span id="current-year">2026</span> EgonDMario · 超级马里奥</span>
+        <span>© <span id="current-year">2026</span> EgonDMario</span>
         <span>Built with plain HTML, CSS &amp; JS · Hosted on GitHub Pages</span>
       </div>
     </div>
